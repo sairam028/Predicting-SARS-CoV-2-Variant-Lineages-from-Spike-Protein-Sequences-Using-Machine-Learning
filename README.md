@@ -57,14 +57,14 @@ Sarvs-Cov/
 
 ## Features Implemented
 
-### ✅ Core Pipeline
+### Core Pipeline
 - FASTA parsing with BioPython
 - Quality control filters
 - K-mer feature extraction
 - Train/validation/test splits
 - Model comparison
 
-### ✅ Advanced Features (New!)
+### Advanced Features (New!)
 - **5-fold cross-validation** for robust evaluation
 - **Hyperparameter tuning** with RandomizedSearchCV
 - **Learning curves** to diagnose bias/variance
@@ -110,3 +110,4 @@ Educational project - free to use and modify.
 ## Contact
 
 For questions or issues, please open an issue in the repository.
+
